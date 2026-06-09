@@ -1,0 +1,6 @@
+﻿.env
+src/.chroma/
+src/artifacts/
+__pycache__/
+*.pyc
+.env.local
